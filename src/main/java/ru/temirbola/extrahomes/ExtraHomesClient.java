@@ -61,7 +61,7 @@ public class ExtraHomesClient implements ClientModInitializer {
                             feedback("Сначала зайди на сервер.");
                             return 0;
                         }
-                        String currentDimension = mc.level.dimension().location().toString();
+                        String currentDimension = mc.level.dimension().toString();
                         if (!home.dimension().equals(currentDimension)) {
                             feedback("Точка находится в измерении " + home.dimension() + ". Перейди туда перед телепортацией.");
                             return 0;
