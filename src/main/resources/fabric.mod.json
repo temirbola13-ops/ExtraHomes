@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "extrahomes",
+  "version": "${version}",
+  "name": "ExtraHomes",
+  "description": "Client-side saved teleport points using /tp2p.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.temirbola.extrahomes.ExtraHomesClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
