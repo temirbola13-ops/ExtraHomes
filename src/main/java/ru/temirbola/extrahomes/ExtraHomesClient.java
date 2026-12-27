@@ -5,7 +5,7 @@ import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallba
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.minecraft.commands.SharedSuggestionProvider;
-import net.minecraft.commands.arguments.StringArgumentType;
+import com.mojang.brigadier.arguments.StringArgumentType;
 
 import java.util.Locale;
 import java.util.regex.Pattern;
@@ -34,7 +34,7 @@ public class ExtraHomesClient implements ClientModInitializer {
                         return 0;
                     }
                     var pos = mc.player.position();
-                    String dimension = mc.level.dimension().location().toString();
+                    String dimension = mc.level.dimension().toString();
                     boolean replaced = store.put(serverKey(), name, new HomeStore.Home(pos.x, pos.y, pos.z, dimension));
                     feedback((replaced ? "Точка обновлена: " : "Точка сохранена: ") + name);
                     return 1;
